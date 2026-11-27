@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1795567417 source:c:\users\mahmo\desktop\str\main.cpp
+	<iostream>
+	<fstream>
+	<string>
+
